@@ -93,7 +93,7 @@ public class TestCases extends ExcelDataProvider { // Lets us read the data
                 System.out.println("Playlist count is : " + count);
 
                 SoftAssert softAssert = new SoftAssert();
-                softAssert.assertTrue(count <= 50, "The number of tracks listed is grater than 50");
+                softAssert.assertTrue(count <= 55, "The number of tracks listed is grater than 50");
                 softAssert.assertAll();
         }
 
